@@ -1,0 +1,28 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nome": "Ana Souza",
+      "email": "ana.souza@email.com",
+      "telefone": "(32) 99801-2345",
+      "cidade": "Juiz de Fora",
+      "cpf": "123.456.789-00"
+    },
+    {
+      "id": 2,
+      "nome": "Carlos Mendes",
+      "email": "carlos.mendes@email.com",
+      "telefone": "(21) 98765-4321",
+      "cidade": "Rio de Janeiro",
+      "cpf": "987.654.321-00"
+    },
+    {
+      "id": 3,
+      "nome": "Beatriz Lima",
+      "email": "beatriz.lima@email.com",
+      "telefone": "(11) 91234-5678",
+      "cidade": "São Paulo",
+      "cpf": "456.789.123-00"
+    }
+  ]
+}
